@@ -15,7 +15,7 @@ from ultralytics import YOLO
 # If best.pt is not in the folder, the app downloads it from Hugging Face Hub.
 # Change MODEL_REPO to your own model repo (or set it in the Space settings).
 LOCAL_MODEL = "best.pt"
-MODEL_REPO = os.environ.get("MODEL_REPO", "your-username/ppe-yolo11n")
+MODEL_REPO = os.environ.get("MODEL_REPO", "Yasindogru/ppe-yolo11n")
 MODEL_FILE = "best.pt"
 
 
